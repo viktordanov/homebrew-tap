@@ -5,23 +5,23 @@ class Uah < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/viktordanov/uah/releases/download/v1.20.2/uah-1.20.2-aarch64-apple-darwin.tar.gz"
-      sha256 "c8783ffaeb9944766cb9b2aaea90eed9fbbc3fa735d8f9444da6539d802e5ce6"
+      url "https://github.com/viktordanov/uah/releases/download/v1.21.0/uah-1.21.0-aarch64-apple-darwin.tar.gz"
+      sha256 "046c17e67b5943990678e3381bef8ef15c71fbd9532c0ae192dab7c528009177"
     end
     on_intel do
-      url "https://github.com/viktordanov/uah/releases/download/v1.20.2/uah-1.20.2-x86_64-apple-darwin.tar.gz"
-      sha256 "b531ac0e61f5595bdf5f10353d6e5a2627bd4db0d62dd8eb634e34c36b3391d1"
+      url "https://github.com/viktordanov/uah/releases/download/v1.21.0/uah-1.21.0-x86_64-apple-darwin.tar.gz"
+      sha256 "848034b2f9afbaf5fb690d54cd3c6fdca7f74ebf5a28ec86d1b3f60b60a4f3f0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/viktordanov/uah/releases/download/v1.20.2/uah-1.20.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cf6e5e80ede291bb087327a3d3359287a384302b55c055ab5c622600dc93cca1"
+      url "https://github.com/viktordanov/uah/releases/download/v1.21.0/uah-1.21.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "075558b1fa4769a2cbb95ca96bd60a6828503f92009ef7d971c1285dec7b1575"
     end
     on_intel do
-      url "https://github.com/viktordanov/uah/releases/download/v1.20.2/uah-1.20.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2e11110aa3642fd64c4f65fe39a769cf17bf538dcbd2539b8ff79451346767f5"
+      url "https://github.com/viktordanov/uah/releases/download/v1.21.0/uah-1.21.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6bcb3f44312eb6667910dd2ba20fdeaf4832434e552ab33bf04b0a4624d49f37"
     end
   end
 
