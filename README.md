@@ -42,22 +42,22 @@ brew uninstall memoria
 
 ## Upgrade Memoria
 
-The formula installs Memoria 0.9.2 on macOS Ventura or newer.
-The [changelog](https://github.com/viktordanov/rs-memoria/blob/v0.9.2/CHANGELOG.md#092---2026-10-11) lists the changes.
+The formula installs Memoria 0.10.0 on macOS Ventura or newer.
+The [changelog](https://github.com/viktordanov/rs-memoria/blob/v0.10.0/CHANGELOG.md#0100---2026-12-26) lists the changes.
 
-0.9.2 adds `memoria onboard`, the starting point for a person or an agent, and colors human output on a terminal.
+0.10.0 asks for fewer reviews, lets a pull request fail only for the documents that it touched, and removes the `Stop` hook.
 It changes no state, configuration, token, or saved-artifact format.
 
-1. Upgrade the executable with `brew upgrade memoria`, and update agent and CI executables to 0.9.2.
-2. Upgrade each installed local agent skill with `memoria agent upgrade --target <claude|codex>`. The skill text is unchanged, but its recorded version is not.
-3. A script that reads human output through a pseudo-terminal now sees colors: add `--color never`, set `NO_COLOR=1`, or read `--format json`.
+1. If you installed the `Stop` hook, run `memoria agent hook uninstall --target <claude|codex>` before you upgrade.
+2. Update CI to 0.10.0 first. Then upgrade the executable with `brew upgrade memoria`.
+3. Upgrade each installed local agent skill with `memoria agent upgrade --target <claude|codex>`. Its text changed.
 
-From 0.8.x, first follow the [0.9.0 migration notes](https://github.com/viktordanov/rs-memoria/blob/v0.9.2/CHANGELOG.md#migration-to-090).
-Keep your committed review history. The binary upgrade does not activate client hooks.
+From 0.8.x, first follow the [0.9.0 migration notes](https://github.com/viktordanov/rs-memoria/blob/v0.10.0/CHANGELOG.md#migration-to-090).
+Keep your committed review history.
 
 Known limits: the evidence budget can silently omit hunks, including with `--details` (OBS001).
 A preview test remains sensitive to Git background maintenance; CI disables automatic maintenance (OBS002).
-The macOS archives are cross-compiled on Linux. Native macOS runtime smoke and Homebrew installation were not run for this release.
+The macOS archives are cross-compiled on Linux. The Apple Silicon archive passed the acceptance checks on a Mac. The Intel archive and the Homebrew installation were not run for this release.
 
 ## Install uah
 
